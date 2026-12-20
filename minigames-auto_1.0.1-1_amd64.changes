@@ -16,20 +16,20 @@ Changes:
  .
    * Release 1.0.1.
 Checksums-Sha1:
- b8df5c9d04f9094b40227572b1956cd674c8af75 1059 minigames-auto_1.0.1-1.dsc
- dc504954e0f860af0685585de0c8eadc6f325c6a 23692 minigames-auto_1.0.1.orig.tar.gz
- 86fc45a5fcc8471551a53a9b9f922bfef18d3f15 63248 minigames-auto_1.0.1-1.debian.tar.xz
- 659fefb2226e0cc7a1356abf83a154d2f6c89c14 85432 minigames-auto_1.0.1-1_all.deb
- 4d2efe3e5c6df557e0a5a74467197f084c60ed35 6247 minigames-auto_1.0.1-1_amd64.buildinfo
+ 0e7f7cdc41bc679a869f72be5f16783a86d0a297 1059 minigames-auto_1.0.1-1.dsc
+ 4f203990685676084371d42aaf3d8ce24d99d442 23838 minigames-auto_1.0.1.orig.tar.gz
+ 050725f52938cfacb298128fff02d00d8dfbe55f 63248 minigames-auto_1.0.1-1.debian.tar.xz
+ 1d6ae7f296990ba086f26a739a74ff5c0ce0d8f2 85564 minigames-auto_1.0.1-1_all.deb
+ 5b09fe16a2573bc76b198750a788334506decd0b 6247 minigames-auto_1.0.1-1_amd64.buildinfo
 Checksums-Sha256:
- 56b4d8d45a9ef229a8d1796ac66ec89e81bb110422dd4b392480def6d5184f0e 1059 minigames-auto_1.0.1-1.dsc
- f4de2867a5c6d71661ae1b435f5323e353a0e8fd67473190467e846d563f9b56 23692 minigames-auto_1.0.1.orig.tar.gz
- c9d37a30002545f986cc82a4b1cacf255e26e93d14b2e0c32649440437b29252 63248 minigames-auto_1.0.1-1.debian.tar.xz
- 57eb3cc90c9ac6be26e4b0f8d389283ba50ed55231e42840f3d8aeae2007d9b1 85432 minigames-auto_1.0.1-1_all.deb
- ea09563df194e8302ae436ba4e4875bf3433fbdc3587954f8477ff9ca70e8451 6247 minigames-auto_1.0.1-1_amd64.buildinfo
+ 9029bc6152a4733bdc864fdcb02130d0d646f26871098117181e594509646254 1059 minigames-auto_1.0.1-1.dsc
+ 76f94cf7132898df20b85416deb2b90c2966e8db01a8d85586ce54edf79325bb 23838 minigames-auto_1.0.1.orig.tar.gz
+ af0d08da603708ddf53c9ded63d237c9a9acb570619415dac152601396faa1ce 63248 minigames-auto_1.0.1-1.debian.tar.xz
+ e788fb02ba14faea3d9230ecd3eb0c80b9298f0faf57d8261d1a246976323d1a 85564 minigames-auto_1.0.1-1_all.deb
+ a78621644dab7f7237a97452d22e05a820256fd98b3caede20e2269e450af61d 6247 minigames-auto_1.0.1-1_amd64.buildinfo
 Files:
- b076c8800a02cffdee47d5bdca4c7d8e 1059 web optional minigames-auto_1.0.1-1.dsc
- 5c7a9d0f9330ad9804b31a1ceeb0c992 23692 web optional minigames-auto_1.0.1.orig.tar.gz
- a288e8664994d268937caf04bd687693 63248 web optional minigames-auto_1.0.1-1.debian.tar.xz
- 2be807300ee19bb58c054de164788c8a 85432 web optional minigames-auto_1.0.1-1_all.deb
- 749eb26952921741387948ea4d694727 6247 web optional minigames-auto_1.0.1-1_amd64.buildinfo
+ 78aef85d68e5af67a6bbf923c5525954 1059 web optional minigames-auto_1.0.1-1.dsc
+ 62500326a6c2aacb50621c5e53e71066 23838 web optional minigames-auto_1.0.1.orig.tar.gz
+ e414adb931e681f1ee36ba654a371e26 63248 web optional minigames-auto_1.0.1-1.debian.tar.xz
+ 0cc895dfd4ce012a38ee78c1667046fa 85564 web optional minigames-auto_1.0.1-1_all.deb
+ 55a31ba18dc1354a9c307a75f57f9816 6247 web optional minigames-auto_1.0.1-1_amd64.buildinfo

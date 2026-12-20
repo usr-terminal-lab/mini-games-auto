@@ -12,11 +12,11 @@ Build-Depends: debhelper-compat (= 13)
 Package-List:
  minigames-auto deb web optional arch=all
 Checksums-Sha1:
- dc504954e0f860af0685585de0c8eadc6f325c6a 23692 minigames-auto_1.0.1.orig.tar.gz
- 86fc45a5fcc8471551a53a9b9f922bfef18d3f15 63248 minigames-auto_1.0.1-1.debian.tar.xz
+ 4f203990685676084371d42aaf3d8ce24d99d442 23838 minigames-auto_1.0.1.orig.tar.gz
+ 050725f52938cfacb298128fff02d00d8dfbe55f 63248 minigames-auto_1.0.1-1.debian.tar.xz
 Checksums-Sha256:
- f4de2867a5c6d71661ae1b435f5323e353a0e8fd67473190467e846d563f9b56 23692 minigames-auto_1.0.1.orig.tar.gz
- c9d37a30002545f986cc82a4b1cacf255e26e93d14b2e0c32649440437b29252 63248 minigames-auto_1.0.1-1.debian.tar.xz
+ 76f94cf7132898df20b85416deb2b90c2966e8db01a8d85586ce54edf79325bb 23838 minigames-auto_1.0.1.orig.tar.gz
+ af0d08da603708ddf53c9ded63d237c9a9acb570619415dac152601396faa1ce 63248 minigames-auto_1.0.1-1.debian.tar.xz
 Files:
- 5c7a9d0f9330ad9804b31a1ceeb0c992 23692 minigames-auto_1.0.1.orig.tar.gz
- a288e8664994d268937caf04bd687693 63248 minigames-auto_1.0.1-1.debian.tar.xz
+ 62500326a6c2aacb50621c5e53e71066 23838 minigames-auto_1.0.1.orig.tar.gz
+ e414adb931e681f1ee36ba654a371e26 63248 minigames-auto_1.0.1-1.debian.tar.xz

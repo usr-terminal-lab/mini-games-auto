@@ -4,17 +4,17 @@ Binary: minigames-auto
 Architecture: all source
 Version: 1.0.1-1
 Checksums-Md5:
- b076c8800a02cffdee47d5bdca4c7d8e 1059 minigames-auto_1.0.1-1.dsc
- 2be807300ee19bb58c054de164788c8a 85432 minigames-auto_1.0.1-1_all.deb
+ 78aef85d68e5af67a6bbf923c5525954 1059 minigames-auto_1.0.1-1.dsc
+ 0cc895dfd4ce012a38ee78c1667046fa 85564 minigames-auto_1.0.1-1_all.deb
 Checksums-Sha1:
- b8df5c9d04f9094b40227572b1956cd674c8af75 1059 minigames-auto_1.0.1-1.dsc
- 659fefb2226e0cc7a1356abf83a154d2f6c89c14 85432 minigames-auto_1.0.1-1_all.deb
+ 0e7f7cdc41bc679a869f72be5f16783a86d0a297 1059 minigames-auto_1.0.1-1.dsc
+ 1d6ae7f296990ba086f26a739a74ff5c0ce0d8f2 85564 minigames-auto_1.0.1-1_all.deb
 Checksums-Sha256:
- 56b4d8d45a9ef229a8d1796ac66ec89e81bb110422dd4b392480def6d5184f0e 1059 minigames-auto_1.0.1-1.dsc
- 57eb3cc90c9ac6be26e4b0f8d389283ba50ed55231e42840f3d8aeae2007d9b1 85432 minigames-auto_1.0.1-1_all.deb
+ 9029bc6152a4733bdc864fdcb02130d0d646f26871098117181e594509646254 1059 minigames-auto_1.0.1-1.dsc
+ e788fb02ba14faea3d9230ecd3eb0c80b9298f0faf57d8261d1a246976323d1a 85564 minigames-auto_1.0.1-1_all.deb
 Build-Origin: Ubuntu
 Build-Architecture: amd64
-Build-Date: Sun, 20 Dec 2026 20:13:03 +0800
+Build-Date: Sun, 20 Dec 2026 20:26:45 +0800
 Build-Tainted-By:
  merged-usr-via-aliased-dirs
  usr-local-has-configs
