@@ -1,0 +1,24 @@
+Package: minigames-auto
+Version: 1.0.0-1
+Architecture: all
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Installed-Size: 212
+Depends: sensible-utils | xdg-utils
+Recommends: google-chrome-stable
+Section: web
+Priority: optional
+Homepage: https://github.com/usr-terminal-lab/mini-games-auto
+Filename: ./minigames-auto_1.0.0-1_all.deb
+Size: 83318
+MD5sum: 9450d9a596c62458f584f0320963961c
+SHA256: 54a3065c701a48fce3404f1c7030ea872113a56b363888c84601474e385e9bab
+Description: 13 offline mini games with an autopilot
+ The same single-file collection of 13 lightweight browser mini games,
+ with the 1.0.9 page base and an AUTO switch in the corner. Turn it on and
+ the page plays by itself: binary search in Guess the Number, automatic
+ hands in Rock Paper Scissors, automatic taps in the arcade games,
+ automatic moves in Tic-Tac-Toe and taps on green in Reaction Test.
+ The switch is remembered between sessions. Bilingual English/Chinese
+ interface, works offline.
+ .
+ Launcher: minigames-auto.
