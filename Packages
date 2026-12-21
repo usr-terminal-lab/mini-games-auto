@@ -1,25 +1,26 @@
 Package: minigames-auto
-Version: 1.1.3-1
+Version: 1.0.4-1
 Architecture: all
 Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
-Installed-Size: 215
+Installed-Size: 216
 Depends: sensible-utils | xdg-utils
 Recommends: google-chrome-stable
 Section: web
 Priority: optional
 Homepage: https://github.com/usr-terminal-lab/mini-games-auto
-Filename: ./minigames-auto_1.1.3-1_all.deb
-Size: 89904
-MD5sum: 65e56514b2c0f2116f49e75b8e08caa3
-SHA256: f080a4b3396aba18f4c09e428dd5311861cc228014b521b6dc87a1d6868bf58d
+Filename: ./minigames-auto_1.0.4-1_all.deb
+Size: 89812
+MD5sum: dea3430fe75c6adb8ca3361eafcb9fd9
+SHA256: 6cf4bfbc29127795400183895ab17fcb31cd706fa58b69fb540078fd021bb3c5
 13 offline mini games with a real autopilot
  The same single-file collection of 13 lightweight browser mini games.
- 1.1.3 is rebuilt on the 1.1.3 shell: the injected autopilot scripts now
- reach the game document without a stray backslash before </script>, so
- all 13 drivers actually run; Whack-a-Mole starts itself, Pong alternates
- between perfect tracking and letting the ball through so points appear,
- and the stats export writes straight into Download/MiniGames through a
- native MediaStore bridge (no storage permission). Bilingual
+ 1.0.2 fixes the two games that still felt manual: Tic-Tac-Toe now plays
+ a line that beats the built-in computer every time, and Reaction Test
+ starts itself, waits for green and taps within a few dozen
+ milliseconds. The autopilot still opens the games one after another and
+ plays them: Pong tracking the ball, Whack-a-Mole with a visible hit
+ burst, balloons, breakout, catch fruit, dodge asteroids, jigsaw search,
+ number search, wheel, rock-paper-scissors and the piano. Bilingual
  English/Chinese interface, works offline.
  .
  Launcher: minigames-auto.
