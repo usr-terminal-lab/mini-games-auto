@@ -1,26 +1,15 @@
 Package: minigames-auto
-Version: 1.0.4-1
+Version: 1.0.5-1
 Architecture: all
 Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
-Installed-Size: 216
+Installed-Size: 392
 Depends: sensible-utils | xdg-utils
 Recommends: google-chrome-stable
 Section: web
 Priority: optional
 Homepage: https://github.com/usr-terminal-lab/mini-games-auto
-Filename: ./minigames-auto_1.0.4-1_all.deb
-Size: 89812
-MD5sum: dea3430fe75c6adb8ca3361eafcb9fd9
-SHA256: 6cf4bfbc29127795400183895ab17fcb31cd706fa58b69fb540078fd021bb3c5
-13 offline mini games with a real autopilot
- The same single-file collection of 13 lightweight browser mini games.
- 1.0.2 fixes the two games that still felt manual: Tic-Tac-Toe now plays
- a line that beats the built-in computer every time, and Reaction Test
- starts itself, waits for green and taps within a few dozen
- milliseconds. The autopilot still opens the games one after another and
- plays them: Pong tracking the ball, Whack-a-Mole with a visible hit
- burst, balloons, breakout, catch fruit, dodge asteroids, jigsaw search,
- number search, wheel, rock-paper-scissors and the piano. Bilingual
- English/Chinese interface, works offline.
- .
- Launcher: minigames-auto.
+Filename: ./minigames-auto_1.0.5-1_all.deb
+Size: 104820
+MD5sum: 9fb803f81d62ff7ea8d977b94b38f0a8
+SHA256: 346a0ea898baac48bfd6541bd08aa9e711ff98c11e2c1441b82478139249957a
+13 offline mini games on the autopilot line, plus 35 major and 85 minor shell features
