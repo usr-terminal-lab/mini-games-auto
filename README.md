@@ -2,6 +2,12 @@
 
 Mini Games Auto — built on the Mini Games **1.0.9** page, shipped as one HTML file, an Android APK and a Debian package.
 
+## Screenshot
+
+The real page from this repository's latest release, opened at phone width. The `AUTO` switch sits in the header.
+
+![Home screen with the AUTO switch](docs/screenshots/01-home.png)
+
 ## What it is
 
 The same 13 lightweight browser mini games, plus an **AUTO** switch in the corner.
